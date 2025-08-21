@@ -15,4 +15,4 @@ def index_page() -> None:
 # this call shows that you can also move the whole page creation into a separate file
 all_pages.create()
 
-ui.run(title='Getting Started With NiceGUI')
+ui.run(title='Build your own PDF', port=8081)

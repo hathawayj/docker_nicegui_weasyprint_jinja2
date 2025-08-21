@@ -1,13 +1,13 @@
 services:
-  nicegui:
+  weasyprint:
     build:
       dockerfile: Dockerfile
       context: .
-    container_name: NiceGUI
+    container_name: PDFgenerator
     cpus: 2
     mem_limit: 2048m
     ports:
-      - "8080:8080"
+      - "8081:8081"
     environment:
       - NICEGUI_STORAGE_DIR="/data"
       - NICEGUI_PORT=8080

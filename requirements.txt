@@ -1,6 +1,11 @@
 polars
 pyecharts
 QuickEcharts
+nicegui
 nicegui-tabulator
 plotly
 great_tables
+weasyprint
+jinja2
+babel
+cmarkgfm
